@@ -1,4 +1,4 @@
-# DeskBuddy — ESP32-S3 Desk Companion Bot
+# CloudBuddy — ESP32-S3 Cloud DeskCompanion Bot- Powered By Ai
 
 A tap-controlled desk robot with OLED emoji display, speaker sound effects, capacitive touch input, timers, alarms, Pomodoro, eye rest reminders, and personality modes.
 
