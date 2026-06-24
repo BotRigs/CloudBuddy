@@ -49,7 +49,7 @@ void setup() {
     Serial.begin(115200);
     delay(500);
     Serial.println("=== DeskBuddy Booting ===");
-
+    //code change test................
     // ── 1. Init speaker ──────────────────────────────────────
     // dock_speaker(pin, sample_rate, bit_depth)
     dock_speaker(PIN_SPEAKER, 8000, 8);
